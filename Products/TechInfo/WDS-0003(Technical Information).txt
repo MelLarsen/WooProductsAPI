@@ -1,0 +1,15 @@
+WDS-0003 Technical Information
+
+Safety
+• Read all instructions before use.
+• Do not operate if the unit is damaged.
+• Disconnect power before servicing.
+
+Performance
+• Duty cycle: 30% at rated load
+• Recommended service interval: 12 months
+
+Troubleshooting
+• No power: Check supply and fuse.
+• Intermittent operation: Inspect connections and ventilation.
+• Noise/vibration: Verify mounting and tighten fasteners.

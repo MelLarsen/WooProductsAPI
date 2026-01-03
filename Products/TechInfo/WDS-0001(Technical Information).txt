@@ -1,0 +1,19 @@
+WDS-0001 Technical Information
+
+• Application: General purpose testing product
+• Material: Powder-coated steel housing
+• Finish: Black
+• Mounting: Wall or panel mount
+
+Electrical
+• Supply: 220–240 VAC, 50/60 Hz
+• Consumption: 18 W (typical)
+
+Dimensions
+• Width: 120 mm
+• Height: 80 mm
+• Depth: 45 mm
+
+Notes
+• Keep unit dry and away from direct heat sources.
+• If wiring is required, isolate supply before installation.

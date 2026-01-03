@@ -1,0 +1,19 @@
+WDS-0002 Technical Information
+
+Overview
+• Designed for light-duty workshop use
+• Suitable for indoor environments
+
+Specifications
+• Operating temperature: 0°C to 40°C
+• Storage temperature: -10°C to 60°C
+• IP rating: IP20
+• Weight: 0.45 kg
+
+Package contents
+• 1x Unit
+• 1x Quick-start guide
+
+Care instructions
+• Clean with a soft, dry cloth only.
+• Do not use solvents or abrasive cleaners.
